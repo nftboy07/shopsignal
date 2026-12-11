@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:19,162
+A kirana shopkeeper reorders from memory. Stock out, the customer walks. Overstock, cash sits on the shelf. This is ShopSignal.
+
+2
+00:00:19,162 --> 00:00:35,924
+Three inputs: onion, 18 kg in stock, 120 daily footfall, neighbourhood. No sign-up, no POS history needed.
+
+3
+00:00:35,924 --> 00:00:55,062
+7-day demand 150.4 kg. Stock lasts 0.8 days. Reorder 133 kg today.
+
+4
+00:00:55,062 --> 00:01:17,210
+Price-shock risk HIGH 81/100, with evidence: trend +10.9%, volatility 13%, momentum +2.1%. No black box.
+
+5
+00:01:17,210 --> 00:01:31,846
+Margin-guard price Rs 47.5/kg. Everything collapses into one WhatsApp-ready alert.
+
+6
+00:01:31,846 --> 00:01:46,184
+Footfall 200: demand 250.7 kg, reorder 233 kg. It's a model, not a screenshot.
+
+7
+00:01:46,184 --> 00:02:06,450
+Seeded data, labelled on screen. No users or revenue claimed. ShopSignal: tomorrow's answer, today, in one message.

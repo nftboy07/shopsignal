@@ -1,0 +1,12 @@
+import assert from "node:assert";
+import { CATALOG, forecast } from "./server.js";
+assert.equal(CATALOG.length, 10);
+const onion = CATALOG.find(x => x.id === "onion");
+const f = forecast(onion, { stock: 40, footfall: 120, locality: "neighbourhood" });
+assert.equal(f.days.length, 7);
+assert.ok(f.weekDemand > 0 && f.reorderQty >= 0);
+assert.ok(f.shockScore >= 0 && f.shockScore <= 100);
+assert.ok(f.alert.includes("ShopSignal"));
+const milk = forecast(CATALOG.find(x => x.id === "milk"), { stock: 5, footfall: 200, locality: "market" });
+assert.ok(milk.reorderQty <= Math.ceil(milk.dailyAvg * 2), "perishable cover capped");
+console.log("tests ok", { onionShock: f.shockScore, band: f.shockBand, weekDemand: f.weekDemand });
