@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ShopSignal — kirana demand &amp; price-shock desk</title>
+<link rel="stylesheet" href="style.css" /></head>
+<body><main>
+<header><h1>🛒 ShopSignal</h1>
+<p class="sub">Kirana demand + price-shock desk · Rack It Up 2026 · Team Crypto Relic · Local Business &amp; Commerce</p>
+<p class="note">Demo data is seeded &amp; labelled — the forecast engine is live. No login needed.</p></header>
+<section class="card"><h2>1 · Your shop, one item</h2>
+<form id="f">
+<label>Item <select id="item"></select></label>
+<label>Stock on hand (<span id="unit">kg</span>) <input id="stock" type="number" value="40" min="0" step="any" required /></label>
+<label>Daily footfall <input id="footfall" type="number" value="120" min="1" required /></label>
+<label>Locality <select id="locality"></select></label>
+<button type="submit">Forecast →</button></form>
+<p id="err" class="err"></p></section>
+<section id="out" class="card hidden"><h2>2 · Signal</h2>
+<div id="headline"></div><div id="chart"></div><div id="days"></div>
+<h3>Price-shock evidence</h3><div id="signals"></div>
+<h3>WhatsApp-ready alert</h3><textarea id="alert" rows="3" readonly></textarea>
+<button id="copy" type="button">Copy alert</button> <span id="copied"></span></section>
+<footer><p id="health"></p></footer>
+</main><script src="app.js"></script></body></html>
